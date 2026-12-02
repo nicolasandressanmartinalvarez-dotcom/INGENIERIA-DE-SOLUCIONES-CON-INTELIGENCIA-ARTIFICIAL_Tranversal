@@ -38,5 +38,5 @@ Solución basada en **Agentes de IA, Arquitectura RAG y Protocolos de Seguridad 
 * `Asistente_Integral_DuocUC.ipynb`: Notebook de Google Colab con el pipeline RAG, agentes `v1` y `v2`, evaluación batch, pruebas *Red Team* y demostración interactiva.
 * `Informe_EFT_ISY0101.pdf`: Informe técnico completo con análisis del caso, arquitectura, métricas de observabilidad y reflexiones.
 * `dashboard_eft_duoc.html`: Tablero visual interactivo generado con Plotly.
-* Dos archivos pdfs del reglamento del Duoc
+* `Dos archivos pdfs del reglamento del Duoc`
 ---
